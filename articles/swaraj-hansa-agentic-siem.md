@@ -14,7 +14,7 @@ Most "AI SIEM" demos put a language model in the critical path and hope for the 
 
 Swaraj Hansa is ESDS's answer to that, and I architected and led the build of it. This is how the system is put together and, more importantly, where the model is deliberately *not* trusted.
 
-![Swaraj Hansa architecture: Wazuh agents over mTLS into Logstash and Kafka, a normaliser, deterministic risk scoring that gates a local LLM triage layer, then PostgreSQL and OpenSearch feeding a FastAPI and React analyst console, over a four-layer tenant isolation band.](/assets/swaraj-hansa-architecture.svg)
+![Swaraj Hansa architecture: Wazuh agents over mTLS into Logstash and Kafka, a normaliser, deterministic risk scoring that gates a local LLM triage layer, then PostgreSQL and OpenSearch feeding a FastAPI and React analyst console, over a four-layer tenant isolation band.](../assets/swaraj-hansa-architecture.svg)
 
 ## The pipeline
 
