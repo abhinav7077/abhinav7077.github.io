@@ -321,7 +321,7 @@
                             </div>
                         </div>
                         <h3 class="card-title">Swaraj Hansa — Agentic AI SIEM</h3>
-                        <p class="card-pitch">A <strong>multi-tenant MSSP SIEM</strong> I architected and lead-built at ESDS: Wazuh &rarr; Logstash &rarr; Kafka &rarr; normaliser &rarr; guarded LLM triage &rarr; PostgreSQL + OpenSearch &rarr; FastAPI/React, with inference kept local via Ollama.</p>
+                        <p class="card-pitch">A <strong>multi-tenant MSSP SIEM</strong> I architected and lead-built at ESDS, with guarded LLM triage and inference kept local.</p>
                         <div class="card-stack">
                             <span class="stack-chip">Kafka</span>
                             <span class="stack-chip">OpenSearch</span>
@@ -331,7 +331,6 @@
                         <ul class="card-features">
                             <li><span class="feat-arrow">→</span> 105 raw alerts deduplicated to ~18 incidents; 7/7 attack scenarios routed correctly</li>
                             <li><span class="feat-arrow">→</span> Prompt-injection defence &amp; fail-safe JSON verdicts, mapped to OWASP LLM Top 10</li>
-                            <li><span class="feat-arrow">→</span> Four-layer tenant isolation (mTLS, per-tenant indices, PostgreSQL RLS, app scoping)</li>
                         </ul>
                         <div class="card-links">
                             <span class="card-link is-static">Internal &middot; ESDS</span>
@@ -529,9 +528,9 @@
                             <span class="tl-date">Nov 2024 — Present</span>
                         </div>
                         <ul class="tl-details">
-                            <li>Architected and lead-built <strong>Swaraj Hansa</strong>, an agentic multi-tenant SIEM for MSSP clients (Wazuh &rarr; Kafka &rarr; AI triage &rarr; PostgreSQL + OpenSearch &rarr; FastAPI/React)</li>
+                            <li>Architected and lead-built <strong>Swaraj Hansa</strong>, an agentic multi-tenant SIEM for MSSP clients</li>
                             <li>Hardened the LLM triage path against prompt injection and excessive agency, with fail-safe JSON verdicts and a human review queue, mapped to the <strong>OWASP Top 10 for LLMs</strong></li>
-                            <li>Enforced four-layer tenant isolation (mTLS identity, per-tenant indices, PostgreSQL RLS, app scoping); validated 105 raw alerts &rarr; ~18 incidents with 7/7 scenarios routed correctly</li>
+                            <li>Validated the triage pipeline: 105 raw alerts &rarr; ~18 incidents with 7/7 scenarios routed correctly</li>
                             <li>Performed L1&ndash;L2 incident triage on <strong>QRadar</strong>, <strong>Seceon</strong> and <strong>Wazuh</strong> against SLAs; reported KPIs/KRIs to client stakeholders</li>
                         </ul>
                         <div class="tl-techs">
@@ -671,18 +670,6 @@
                             <span>Best Practices</span>
                         </div>
                         <a class="rc-link" href="research/owasp-top-10-llms.html">Read the breakdown &rarr;</a>
-                    </div>
-
-                    <div class="research-card" id="research-agentic">
-                        <div class="rc-icon" aria-hidden="true">🤖</div>
-                        <h4>Agentic AI for SOC</h4>
-                        <p>How I put an LLM into a production SIEM safely — a deterministic risk gate in front, a human review queue behind, and four layers of tenant isolation underneath.</p>
-                        <div class="rc-tags">
-                            <span>Swaraj Hansa</span>
-                            <span>Autonomous SOC</span>
-                            <span>Case Study</span>
-                        </div>
-                        <a class="rc-link" href="research/swaraj-hansa-agentic-siem.html">Read the case study &rarr;</a>
                     </div>
 
                     <div class="research-card" id="research-ueba">
